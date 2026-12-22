@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot de Atendimento — Loja Exemplo</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="chat">
+    <header class="chat-header">
+      <h1>Atendimento — Loja Exemplo</h1>
+      <p>Pergunte sobre pedidos, entrega, troca, pagamento, garantia ou conta.</p>
+    </header>
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <div class="suggestions">
+      <button type="button" data-q="Qual é o prazo de entrega?">Prazo de entrega</button>
+      <button type="button" data-q="Como solicito uma troca?">Como trocar</button>
+      <button type="button" data-q="Quais formas de pagamento vocês aceitam?">Formas de pagamento</button>
+      <button type="button" data-q="Como acompanho meu pedido?">Acompanhar pedido</button>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="Digite sua pergunta..." autocomplete="off" required maxlength="1000">
+      <button type="submit">Enviar</button>
+    </form>
+    <p class="hint">As respostas usam apenas a base de conhecimento da loja e citam a fonte. Se eu não souber, vou dizer.</p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

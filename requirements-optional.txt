@@ -1,0 +1,7 @@
+# Dependências opcionais (modo embeddings / QA).
+# Não são instaladas por padrão: exigem torch (~1 GB) e download de
+# modelos do Hugging Face. Instale só para ativar RAG_MODE=embeddings
+# ou RAG_QA=1, conforme o README.
+sentence-transformers==3.3.1
+transformers==4.47.1
+torch==2.5.1
