@@ -1,0 +1,4 @@
+[build]
+  base = "web-demo"
+  publish = "."
+  command = "cp ../app/rag.py source.txt && cp ../data/knowledge_base.json knowledge_base.json"
